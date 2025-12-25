@@ -1,0 +1,91 @@
+.classes {
+  padding: 6rem 2rem;
+}
+
+.classes-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.classes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.class-card {
+  background: linear-gradient(135deg, rgba(255, 0, 110, 0.05), rgba(131, 56, 236, 0.05));
+  border-radius: 15px;
+  overflow: hidden;
+  border: 2px solid;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.class-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(255, 0, 110, 0.2);
+}
+
+.class-header {
+  padding: 1.5rem;
+  color: white;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.class-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.class-body {
+  padding: 1.5rem;
+}
+
+.class-info {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.info-label {
+  font-size: 0.85rem;
+  color: #b0b0b0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+}
+
+.info-value {
+  font-size: 1rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.join-btn {
+  width: 100%;
+  padding: 0.8rem 1.5rem;
+  margin-top: 1rem;
+  background: linear-gradient(45deg, #ff006e, #8338ec);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.join-btn:hover {
+  box-shadow: 0 5px 15px rgba(255, 0, 110, 0.4);
+}
+
+@media (max-width: 768px) {
+  .classes {
+    padding: 4rem 1rem;
+  }
+
+  .classes-grid {
+    grid-template-columns: 1fr;
+  }
+}

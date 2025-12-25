@@ -1,0 +1,113 @@
+.trainers {
+  padding: 6rem 2rem;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.trainers-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.trainers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.trainer-card {
+  background: linear-gradient(135deg, rgba(255, 0, 110, 0.05), rgba(131, 56, 236, 0.05));
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid rgba(255, 0, 110, 0.2);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.trainer-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #ff006e, #8338ec);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.trainer-card:hover::before {
+  transform: scaleX(1);
+}
+
+.trainer-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(255, 0, 110, 0.5);
+  box-shadow: 0 15px 40px rgba(255, 0, 110, 0.15);
+}
+
+.trainer-image {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.trainer-card:hover .trainer-image {
+  transform: scale(1.1) rotate(5deg);
+  filter: drop-shadow(0 0 10px rgba(255, 0, 110, 0.5));
+}
+
+.trainer-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.trainer-specialty {
+  color: #ff006e;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.trainer-bio {
+  color: #b0b0b0;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.trainer-btn {
+  background: linear-gradient(45deg, #ff006e, #8338ec);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.trainer-btn:hover {
+  box-shadow: 0 5px 15px rgba(255, 0, 110, 0.4);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .trainers {
+    padding: 4rem 1rem;
+  }
+
+  .trainers-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .trainer-image {
+    font-size: 3rem;
+  }
+}
